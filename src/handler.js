@@ -70,7 +70,7 @@ const getBookByIdHandler = (req, res) => {
     if (!book) {
         return res.status(404).json({
             status: 'fail',
-            message: 'Buku tidak ditemukan',
+            message: 'Buku tidak dapat ditemukan',
         });
     }
 
